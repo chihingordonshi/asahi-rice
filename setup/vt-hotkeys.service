@@ -1,0 +1,19 @@
+[Unit]
+Description=Virtual console shortcuts for the built-in Apple SPI keyboard
+After=systemd-user-sessions.service
+
+[Service]
+ExecStart=/usr/bin/python3 -I /usr/local/libexec/asahi-vt-hotkeys.py /dev/input/by-path/platform-23510c000.spi-cs-0-event-kbd
+Restart=on-failure
+RestartSec=5s
+NoNewPrivileges=yes
+CapabilityBoundingSet=CAP_SYS_TTY_CONFIG
+DevicePolicy=closed
+DeviceAllow=/dev/input/by-path/platform-23510c000.spi-cs-0-event-kbd r
+DeviceAllow=/dev/tty0 r
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

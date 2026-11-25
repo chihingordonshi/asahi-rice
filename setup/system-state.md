@@ -28,6 +28,17 @@ If login fails, switch to another console with Ctrl+Alt+F3, sign in, and check
 `sudo journalctl -b -u greetd.service`. To restore the existing SDDM setup for the
 next boot, run `sudo systemctl enable --force sddm.service`, then reboot.
 
+### Virtual console shortcuts
+
+On the built-in MacBook keyboard, **Ctrl+Shift+3** switches to `tty3` and
+**Ctrl+Shift+1** returns to `tty1` (Hyprland or tuigreet). Use the number row,
+not the Touch Bar. The system service `vt-hotkeys.service` works independently
+of the compositor and does not consume the keys or log keystrokes.
+
+Deploy on this MacBook with `setup/install-vt-hotkeys.sh` (uses sudo and
+requires `python3-evdev`). Disable it with
+`sudo systemctl disable --now vt-hotkeys.service`.
+
 ## SDDM login screen
 
 For a fresh deployment of the fallback, `setup/install-sddm.sh` installs:
