@@ -303,6 +303,23 @@ hqm-reload() {
     disown
 }
 
+screen-record() (
+    emulate -L zsh
+    setopt noclobber
+    if (( $# > 1 )) || [[ "$1" == -h || "$1" == --help ]]; then
+        print -r -- 'Usage: screen-record [output.mkv] (default: recording.mkv)'
+        (( $# <= 1 ))
+        return
+    fi
+
+    local output="${1:-recording.mkv}"
+    local device="${SCREEN_RECORD_DEVICE:-/dev/dri/card3}"
+    print -ru2 -- 'Press Ctrl+C to stop recording.'
+    command sudo -- ffmpeg -f kmsgrab -device "$device" -framerate 30 -i - \
+        -vf 'hwdownload,format=bgr0,format=yuv420p' \
+        -c:v libx264 -preset ultrafast -f matroska - > "$output"
+)
+
 timelapse() {
     local input="" speed="" duration="" output=""
 
