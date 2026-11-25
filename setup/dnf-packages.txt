@@ -80,6 +80,7 @@ ifuse
 iwd
 jq
 json-c-devel
+kbd
 kdenlive
 kernel-16k
 kernel-16k-modules-extra

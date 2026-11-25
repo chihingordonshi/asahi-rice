@@ -9,8 +9,8 @@ backup="$config.before-tuigreet"
 sessions=/etc/greetd/tuigreet-sessions
 session=/usr/share/wayland-sessions/hyprland-uwsm.desktop
 
-rpm -q --quiet greetd tuigreet hyprland-uwsm || {
-    printf 'Install greetd, tuigreet and hyprland-uwsm first.\n' >&2
+rpm -q --quiet greetd tuigreet hyprland-uwsm kbd || {
+    printf 'Install greetd, tuigreet, hyprland-uwsm and kbd first.\n' >&2
     exit 1
 }
 test -r "$session"
@@ -25,8 +25,10 @@ if sudo test -f "$config" && ! sudo cmp -s "$source_dir/config.toml" "$config" &
     sudo cp -a -- "$config" "$backup"
 fi
 sudo install -o root -g root -m 0644 "$source_dir/config.toml" "$config"
+scale_dropin=/etc/systemd/system/greetd.service.d/20-console-scale.conf
+sudo install -D -o root -g root -m 0644 "$source_dir/20-console-scale.conf" "$scale_dropin"
 if command -v restorecon >/dev/null 2>&1; then
-    sudo restorecon -R /etc/greetd
+    sudo restorecon -R /etc/greetd "${scale_dropin%/*}"
 fi
 
 # Fedora's SDDM and greetd both use the display-manager.service alias.

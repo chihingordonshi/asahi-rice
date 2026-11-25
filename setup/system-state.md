@@ -12,7 +12,10 @@ machine-specific.
 [`greetd/config.toml`](greetd/config.toml) and [`greetd/tuigreet.sh`](greetd/tuigreet.sh)
 in `/etc/greetd/`. The greeter shows **Forever FOSS** and the date and time in
 Rosé Pine Moon. It loads the palette only on `tty1` so the Linux console can
-show the intended colors. The sole entry in the F3 session menu is the packaged
+show the intended colors. The [`20-console-scale.conf`](greetd/20-console-scale.conf)
+greetd service drop-in doubles the console font from 8×16 to 16×32 pixels on
+`tty1`, scaling the whole greeter without changing Hyprland or other consoles.
+The sole entry in the F3 session menu is the packaged
 **Hyprland (uwsm-managed)** desktop entry. Password authentication is unchanged;
 there is no autologin.
 
