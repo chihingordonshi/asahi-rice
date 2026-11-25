@@ -2,12 +2,32 @@
 
 Home files are symlinked through `setup/home-files.txt`. System files are
 root-owned copies, **not** symlinks into this user-owned checkout. The bootstrap
-covers packages, SDDM, power-button handling and Touch Bar permissions; networking,
-firewall policy, optional service reductions and storage below are machine-specific.
+covers packages, tuigreet, power-button handling and Touch Bar permissions;
+networking, firewall policy, optional service reductions and storage below are
+machine-specific.
+
+## Tuigreet login screen
+
+`setup/install-tuigreet.sh` installs root-owned copies of
+[`greetd/config.toml`](greetd/config.toml) and [`greetd/tuigreet.sh`](greetd/tuigreet.sh)
+in `/etc/greetd/`. The greeter shows **Forever FOSS** and the date and time in
+Rosé Pine Moon. It loads the palette only on `tty1` so the Linux console can
+show the intended colors. The sole entry in the F3 session menu is the packaged
+**Hyprland (uwsm-managed)** desktop entry. Password authentication is unchanged;
+there is no autologin.
+
+Rerun `setup/install-tuigreet.sh` after changing these sources. It switches the
+next boot's display manager without stopping the current session. The previous
+greetd config, if different, is saved once as `/etc/greetd/config.toml.before-tuigreet`.
+The installed SDDM configs and theme are left in place.
+
+If login fails, switch to another console with Ctrl+Alt+F3, sign in, and check
+`sudo journalctl -b -u greetd.service`. To restore the existing SDDM setup for the
+next boot, run `sudo systemctl enable --force sddm.service`, then reboot.
 
 ## SDDM login screen
 
-`setup/install-sddm.sh` installs:
+For a fresh deployment of the fallback, `setup/install-sddm.sh` installs:
 
 | Source | System destination |
 | --- | --- |

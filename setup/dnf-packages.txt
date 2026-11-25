@@ -49,6 +49,7 @@ glibc-all-langpacks
 glow
 golang
 google-chrome-stable
+greetd
 grub2-efi-aa64
 grub2-efi-aa64-modules
 grubby
@@ -176,6 +177,7 @@ toilet
 tokei
 tuned
 tuned-ppd
+tuigreet
 uboot-images-armv8
 uchardet-devel
 update-m1n1

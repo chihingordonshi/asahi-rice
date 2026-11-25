@@ -6,7 +6,7 @@ and user-service manifests live in [`setup/`](setup/).
 
 ## Current desktop
 
-- **Hyprland**, configured in Lua, started through **UWSM** from SDDM.
+- **Hyprland**, configured in Lua, started through **UWSM** from **greetd/tuigreet**.
 - **Native Noctalia** provides the bar, launcher, network/Bluetooth/audio popups,
   screenshots, and recursive wallpaper rotation every 15 minutes.
 - **Mako** handles notifications; **hypridle/hyprlock** lock after 15 minutes
@@ -43,9 +43,7 @@ Before installing:
 1. Verify the panel/output settings in `.config/hypr/monitors.lua`
    (`eDP-1`, `2560x1600@60`, scale `1.6`), US keyboard settings in `input.lua`,
    and absolute wallpaper/screenshot paths in `.config/noctalia/config.toml`.
-2. Install JetBrains Mono Nerd Font locally and refresh `fc-cache`. SDDM also
-   needs a root-owned **Bibata Original Classic** cursor theme; see
-   [system configuration](setup/system-state.md#sddm-login-screen).
+2. Install JetBrains Mono Nerd Font locally and refresh `fc-cache`.
 3. Review personal Git identity, desktop launchers, and the username in
    `setup/codex-touchbar.sudoers`.
 4. **On a replica, omit `asahi-rice-sync.timer` and its service/home links.**
@@ -61,7 +59,7 @@ Before installing:
 setup/install.sh
 ```
 
-The installer configures SDDM for the next boot without stopping the current
+The installer configures tuigreet for the next boot without stopping the current
 session. It does **not** reproduce partitioning, the iwd migration, or every
 machine-specific system adjustment; those are described in
 [`setup/system-state.md`](setup/system-state.md).
@@ -80,7 +78,7 @@ setup/configure-ibus.sh  # Run in the user session.
 Replaced files are preserved under `~/.local/state/asahi-rice/backups/`.
 Linking is additive: removing a manifest entry does not remove its old home link.
 
-**Use “Hyprland (uwsm-managed)”, not plain Hyprland.** The SDDM theme pins
+**Tuigreet defaults to “Hyprland (uwsm-managed)”, not plain Hyprland.** It uses
 `/usr/share/wayland-sessions/hyprland-uwsm.desktop`. UWSM activates the graphical
 session targets needed by portals, polkit and the secret-service keyring.
 
@@ -114,7 +112,8 @@ for HTTP and HTTPS and remove the two Zoom scheme defaults in `~/.config/mimeapp
 - [Gentoo boot and `reboot-gentoo`](setup/gentoo-boot.md)
 - [`which-one`: installed package lookup](docs/which-one.md)
 - [Mouse acceleration and disabled custom curve](docs/macos-mouse-acceleration.md)
-- [SDDM theme](setup/sddm/themes/macos/README.md)
+- [Tuigreet setup and SDDM rollback](setup/system-state.md#tuigreet-login-screen)
+- [Retained SDDM theme](setup/sddm/themes/macos/README.md)
 
 ```sh
 python3 -m unittest discover -s tests
