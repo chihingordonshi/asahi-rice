@@ -15,6 +15,8 @@ Rosé Pine Moon. It loads the palette only on `tty1` so the Linux console can
 show the intended colors. The [`20-console-scale.conf`](greetd/20-console-scale.conf)
 greetd service drop-in doubles the console font from 8×16 to 16×32 pixels on
 `tty1`, scaling the whole greeter without changing Hyprland or other consoles.
+It retries briefly after greetd starts because the kernel may defer framebuffer
+console setup until tuigreet first draws. If scaling fails, login still works.
 The sole entry in the F3 session menu is the packaged
 **Hyprland (uwsm-managed)** desktop entry. Password authentication is unchanged;
 there is no autologin.
