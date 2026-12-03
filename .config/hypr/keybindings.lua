@@ -80,6 +80,10 @@ hl.bind("XF86AudioMicMute",     hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_S
 hl.bind("XF86MonBrightnessUp",  hl.dsp.exec_cmd(os.getenv("HOME") .. "/.local/bin/waybar-level brightness up"),   { locked = true, repeating = true })
 hl.bind("XF86MonBrightnessDown",hl.dsp.exec_cmd(os.getenv("HOME") .. "/.local/bin/waybar-level brightness down"), { locked = true, repeating = true })
 
+-- Touch Bar keyboard backlight keys (separate from LCD brightness)
+hl.bind("XF86KbdBrightnessUp",   hl.dsp.exec_cmd("brightnessctl -c leds -d kbd_backlight set +10%"), { repeating = true })
+hl.bind("XF86KbdBrightnessDown", hl.dsp.exec_cmd("brightnessctl -c leds -d kbd_backlight set 10%-"), { repeating = true })
+
 -- Requires playerctl
 hl.bind("XF86AudioNext",  hl.dsp.exec_cmd("playerctl next"),       { locked = true })
 hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
