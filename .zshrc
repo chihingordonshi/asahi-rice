@@ -39,6 +39,9 @@ alias ipynb='cd ~/amsr-venv && source .venv/bin/activate && uv run jupyter lab'
 alias pluto='cd ~/amsr-venv && ./julia -e "using Pluto; Pluto.run()"'
 alias amsr='cd ~/amsr-venv && source .venv/bin/activate'
 alias julia='~/amsr-venv/julia'
+alias jl='~/amsr-venv/julia'
+
+alias venv='source .venv/bin/activate'
 
 alias mount-gentoo='doas mount -o subvol=@ /dev/nvme0n1p11 /mnt/gentoo && doas mount -o subvol=@home /dev/nvme0n1p11 /mnt/gentoo/home && doas mount /dev/nvme0n1p9 /mnt/gentoo/efi'
 
