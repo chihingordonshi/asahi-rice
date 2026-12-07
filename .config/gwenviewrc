@@ -6,26 +6,26 @@ SideBarPage=operations
 MenuBar=Disabled
 
 [Recent Files]
-File1[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-10-11 at 20.36.59.png
-File10[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-25 at 17.10.00-region.png
-File2[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-10-11 at 20.37.18.png
-File3[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-12 at 12.37.13-region.png
-File4[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-12 at 12.37.38-region.png
-File5[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-25 at 15.24.08-region.png
-File6[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-12-02 at 11.20.26-region.png
-File7[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-26 at 16.06.28-region.png
-File8[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-26 at 11.19.00-region.png
-File9[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-25 at 18.54.10-region.png
-Name1[$e]=Screenshot 2026-10-11 at 20.36.59.png
-Name10[$e]=Screenshot 2026-11-25 at 17.10.00-region.png
-Name2[$e]=Screenshot 2026-10-11 at 20.37.18.png
-Name3[$e]=Screenshot 2026-11-12 at 12.37.13-region.png
-Name4[$e]=Screenshot 2026-11-12 at 12.37.38-region.png
-Name5[$e]=Screenshot 2026-11-25 at 15.24.08-region.png
-Name6[$e]=Screenshot 2026-12-02 at 11.20.26-region.png
-Name7[$e]=Screenshot 2026-11-26 at 16.06.28-region.png
-Name8[$e]=Screenshot 2026-11-26 at 11.19.00-region.png
-Name9[$e]=Screenshot 2026-11-25 at 18.54.10-region.png
+File1[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-10-11 at 20.37.18.png
+File10[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-12-07 at 14.18.54-region.png
+File2[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-12 at 12.37.13-region.png
+File3[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-12 at 12.37.38-region.png
+File4[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-25 at 15.24.08-region.png
+File5[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-12-02 at 11.20.26-region.png
+File6[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-26 at 16.06.28-region.png
+File7[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-26 at 11.19.00-region.png
+File8[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-25 at 18.54.10-region.png
+File9[$e]=$HOME/Pictures/Screenshots/Screenshot 2026-11-25 at 17.10.00-region.png
+Name1[$e]=Screenshot 2026-10-11 at 20.37.18.png
+Name10[$e]=Screenshot 2026-12-07 at 14.18.54-region.png
+Name2[$e]=Screenshot 2026-11-12 at 12.37.13-region.png
+Name3[$e]=Screenshot 2026-11-12 at 12.37.38-region.png
+Name4[$e]=Screenshot 2026-11-25 at 15.24.08-region.png
+Name5[$e]=Screenshot 2026-12-02 at 11.20.26-region.png
+Name6[$e]=Screenshot 2026-11-26 at 16.06.28-region.png
+Name7[$e]=Screenshot 2026-11-26 at 11.19.00-region.png
+Name8[$e]=Screenshot 2026-11-25 at 18.54.10-region.png
+Name9[$e]=Screenshot 2026-11-25 at 17.10.00-region.png
 
 [SideBar]
 InformationSplitterSizes=227,248
